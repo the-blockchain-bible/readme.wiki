@@ -3,9 +3,9 @@
 > Use Pull Requst
 
 1.Login your Github account,then fork `the-blockchain-bible/readme`
-
+```
 ![Sample](https://raw.githubusercontent.com/the-blockchain-bible/readme/master/assets/wiki-pr-1.png)
-
+```
 2.Clone your forked repository to your local
 
 3.Make the contribution changes,then commit your changes and push remote
