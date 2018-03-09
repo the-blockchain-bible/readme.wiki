@@ -4,12 +4,20 @@
 
 1.Login your Github account,then fork `the-blockchain-bible/readme`
 
+![Sample](https://raw.githubusercontent.com/the-blockchain-bible/readme/master/assets/wiki-pr-1.png)
+
 2.Clone your forked repository to your local
 
 3.Make the contribution changes,then commit your changes and push remote
 
 4.New pull request
 
+![Sample](https://raw.githubusercontent.com/the-blockchain-bible/readme/master/assets/wiki-pr-2.png)
+
 5.Create pull request and submit,do NOT forget to add your specific commit message
 
-6.Wait our confirm
+![Sample](https://raw.githubusercontent.com/the-blockchain-bible/readme/master/assets/wiki-pr-3.png)
+
+![Sample](https://raw.githubusercontent.com/the-blockchain-bible/readme/master/assets/wiki-pr-4.png)
+
+6.Wait our merge
