@@ -1,4 +1,4 @@
-# How To Contribute With Pull Requst
+# How To Contribute With Pull Request
 
 > Use Pull Requst
 
