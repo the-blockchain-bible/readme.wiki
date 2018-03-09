@@ -21,3 +21,5 @@
 ![Sample](https://raw.githubusercontent.com/the-blockchain-bible/readme/master/assets/wiki-pr-4.png)
 
 6.Wait our merge
+
+Additional [How to keeping a fork up to date](https://gist.github.com/CristinaSolana/1885435)
